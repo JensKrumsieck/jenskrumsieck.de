@@ -11,9 +11,10 @@
 
     <h2>1. Verantwortlicher</h2>
     <p>
-      Jens Krumsieck<br />
-      Celler Str. 108<br />
-      38114 Braunschweig<br />
+      Ratsherr Dr. Jens Krumsieck<br />
+      Rathaus-Altbau, Zimmer A1.60-A1.61<br />
+      Platz der Deutschen Einheit 1<br/>
+      38100 Braunschweig<br />
       Deutschland<br />
       Telefon: 017630629281<br />
       E-Mail: <a href="mailto:mail@jenskrumsieck.de">mail@jenskrumsieck.de</a>
