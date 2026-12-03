@@ -8,9 +8,10 @@
     <h2 class="font-bold my-4 text-xl">Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)</h2>
 
     <p>
-      Jens Krumsieck <br />
-      Celler Str. 108<br />
-      38114 Braunschweig<br />
+      Ratsherr Dr. Jens Krumsieck<br />
+      Rathaus-Altbau, Zimmer A1.60-A1.61<br />
+      Platz der Deutschen Einheit 1</br>
+      38100 Braunschweig<br />
       Deutschland
     </p>
 
@@ -23,8 +24,7 @@
     <h3>Verantwortlich für den Inhalt nach § 18 Abs. 2 Medienstaatsvertrag (MStV)</h3>
     <p>
       Jens Krumsieck<br />
-      Celler Str. 108<br />
-      38114 Braunschweig
+      Adresse, wie oben
     </p>
 
     <h3>Persönliche Website</h3>
