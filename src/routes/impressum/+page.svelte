@@ -10,7 +10,7 @@
     <p>
       Ratsherr Dr. Jens Krumsieck<br />
       Rathaus-Altbau, Zimmer A1.60-A1.61<br />
-      Platz der Deutschen Einheit 1</br>
+      Platz der Deutschen Einheit 1<br />
       38100 Braunschweig<br />
       Deutschland
     </p>
