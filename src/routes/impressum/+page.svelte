@@ -14,7 +14,10 @@
       38100 Braunschweig<br />
       Deutschland
     </p>
-
+    <p>
+    Diese Website ist die private Website von Dr. Jens Krumsieck, Ratsfrau und Gruppenvorsitzende von BÜNDNIS 90/DIE GRÜNEN – Volt – Die PARTEI im Rat der Stadt Braunschweig. 
+    Es handelt sich nicht um ein offizielles Angebot der Stadt Braunschweig, der Ratsgruppe oder des Kreisverbandes Braunschweig von BÜNDNIS 90/DIE GRÜNEN.
+    </p>
     <h3>Kontakt</h3>
     <p>
       Telefon: 017630629281<br />
