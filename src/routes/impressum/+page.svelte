@@ -8,7 +8,7 @@
     <h2 class="font-bold my-4 text-xl">Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)</h2>
 
     <p>
-      Ratsherr Dr. Jens Krumsieck<br />
+      Dr. Jens Krumsieck<br />
       c/o BÜNDNIS 90/DIE GRÜNEN Kreisverband Braunschweig<br/>
       Ägidienmarkt 13<br />
       38100 Braunschweig<br />
